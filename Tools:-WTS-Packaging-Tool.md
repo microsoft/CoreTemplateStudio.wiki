@@ -88,7 +88,7 @@ Where:
 
 Example:
 
-`WtsPackagingTool.exe info -i c:\code\Latest\Templates.mstx `
+`WtsPackagingTool.exe package-task -i c:\code\Latest\Templates.mstx `
 
 ### Extract Package:
 Extracts the package content.
